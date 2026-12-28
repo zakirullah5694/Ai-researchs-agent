@@ -1,0 +1,8 @@
+# AI Research Agent
+
+A single CrewAI agent that searches DuckDuckGo and writes a report using Groq (openai/gpt-oss-120b).
+
+## Deploy on Streamlit Community Cloud
+1. Main file: `app.py`
+2. Python version: 3.12
+3. Secrets: `GROQ_API_KEY = "your-key"`
